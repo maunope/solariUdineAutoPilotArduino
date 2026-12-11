@@ -54,8 +54,7 @@ The following features improve durability and operation:
 ## Circuit Board
 
 
-**WORK IN PROGRESS:** Check the schematic in this repo. I've built and tested it on perfboard; the board design might not be 100% correct, and the layout could definitely 
-use some improvement.
+Both the **Full** and **Simplified** through-hole (THT) PCBs have been redesigned in KiCad 9 (0 DRC errors, 0 unconnected pads), with wide power/motor traces, top & bottom GND pours, M3 mounting holes, and ready-to-manufacture Gerber ZIPs, `BOM.csv`, and `CPL.csv` included in each KiCad folder.
 
 <img src="controllersolari.png" width="640px" alt="Solari Udine Autopilot Circuit Board">
 
@@ -209,14 +208,9 @@ Compile the sketch in debug mode, use serial commands to check what timestamp is
 Realign the EEPROM time with the RTC time, reboot, and check after a few minutes that the RTC module is behaving. If you wish, drop me an email about the problem including the timestamp you had in the RTC module and the one in your EEPROM (or, even better, figure out what's wrong and open a PR :-) ).
 
 
-**Q:** That PCB design is **lame**!
-
-**A:** It is. Any help is much appreciated! ;-)
-
 ## Todo
 - When disabling motion while sleep is skipped (i.e. 2 secs after a pulse), the feedback LED doesn't blink.
 - Add support for Bluetooth communication.
-- Improve KiCad design.
 - Figure out some predictable behavior for when the RTC is known to be f*cked up, i.e., start from 1970 and stop calculating DST.
 
 
