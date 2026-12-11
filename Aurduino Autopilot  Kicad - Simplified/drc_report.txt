@@ -1,0 +1,10 @@
+** Drc report for solari-arduino-simplified.kicad_pcb **
+** Created on 2026-12-11T17:36:05+0100 **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **
