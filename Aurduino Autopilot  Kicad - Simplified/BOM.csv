@@ -1,0 +1,19 @@
+Comment,Designator,Footprint,Quantity,Notes
+Arduino_Nano,Arduino1,Arduino_Nano,1,Arduino Nano v3.x (mount on 2x15 female pin headers)
+0.1uF,CRI1,C_Disc_D5.1mm_W3.2mm_P5.00mm,1,Ceramic disc capacitor 100nF 50V (5mm pitch)
+10uF,CRO1,C_Disc_D5.1mm_W3.2mm_P5.00mm,1,Electrolytic or ceramic capacitor 10uF >=16V (5mm pitch)
+24LC256,Eeprom1,DIP-8_W7.62mm,1,"256kbit I2C EEPROM DIP-8 (CAT24C256 / AT24C256, use DIP-8 socket)"
+ENABLE,Enableswitch1,SW_Slide-03_Wuerth-WS-SLTV_10x2.5x6.4_P2.54mm,1,SPDT 3-pin 2.54mm THT slide switch
+12-24V_IN,J1,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",1,2-pin 5.08mm screw terminal block (KF301 / Phoenix MKDS)
+COIL_OUT,J2,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",1,2-pin 5.08mm screw terminal block (KF301 / Phoenix MKDS)
+to_LCD,J3,TerminalBlock_Xinya_XY308-2.54-4P_1x04_P2.54mm_Horizontal,1,"4-pin 2.54mm terminal block or pin header (5V, SCL, SDA, GND)"
+to_RTC,J5,TerminalBlock_Xinya_XY308-2.54-5P_1x05_P2.54mm_Horizontal,1,"5-pin 2.54mm female header or terminal block (5V, SCL, SDA, NC, GND)"
+L293D,L293D1,DIP-16_W7.62mm,1,Dual H-Bridge motor driver DIP-16 (use DIP-16 socket)
+1k,RR1,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,1/4W Axial THT resistor 1k ohm
+330R,"RR2, lim_en1, lim_fbl1",R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,3,1/4W Axial THT resistor 330 ohm
+STEP_SET,SW1,SW_PUSH_6mm,1,6x6mm 4-pin THT tactile push button
+LM350T,U1,TO-220-3_Vertical,1,Adjustable Linear Regulator TO-220 (LM350T or LM317T; add heatsink for 24V)
+PAU_RED,en_led1,LED_D4.0mm,1,4mm or 5mm Red THT LED
+FB_GRN,feedback_led1,LED_D4.0mm,1,4mm or 5mm Green THT LED
+10k,"pd_en2, pd_enable1, pd_i14, pd_i23, pd_ib1",R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,5,1/4W Axial THT resistor 10k ohm
+4.7k,"pu_i2c_1, pu_i2c_2",R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,2,1/4W Axial THT resistor 4.7k ohm (I2C pull-up)

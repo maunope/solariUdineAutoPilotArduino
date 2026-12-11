@@ -1,0 +1,26 @@
+Designator,Val,Package,Mid X,Mid Y,Layer,Rotation
+Arduino1,Arduino_Nano,Arduino_Nano,46.575mm,36.575mm,Top,270.0
+CRI1,0.1uF,C_Disc_D5.1mm_W3.2mm_P5.00mm,24.075mm,54.575mm,Top,0.0
+CRO1,10uF,C_Disc_D5.1mm_W3.2mm_P5.00mm,33.075mm,54.575mm,Top,0.0
+Eeprom1,24LC256,DIP-8_W7.62mm,68.075mm,56.075mm,Top,90.0
+Enableswitch1,ENABLE,SW_Slide-03_Wuerth-WS-SLTV_10x2.5x6.4_P2.54mm,36.075mm,11.075mm,Top,0.0
+J1,12-24V_IN,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",9.075mm,61.575mm,Top,270.0
+J2,COIL_OUT,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",9.075mm,47.575mm,Top,270.0
+J3,to_LCD,TerminalBlock_Xinya_XY308-2.54-4P_1x04_P2.54mm_Horizontal,76.075mm,37.075mm,Top,270.0
+J5,to_RTC,TerminalBlock_Xinya_XY308-2.54-5P_1x05_P2.54mm_Horizontal,76.075mm,22.075mm,Top,270.0
+L293D1,L293D,DIP-16_W7.62mm,44.075mm,54.075mm,Top,90.0
+RR1,1k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,24.075mm,42.575mm,Top,0.0
+RR2,330R,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,24.075mm,48.075mm,Top,0.0
+SW1,STEP_SET,SW_PUSH_6mm,48.075mm,14.075mm,Top,0.0
+U1,LM350T,TO-220-3_Vertical,24.075mm,62.575mm,Top,0.0
+en_led1,PAU_RED,LED_D4.0mm,24.075mm,6.575mm,Top,0.0
+feedback_led1,FB_GRN,LED_D4.0mm,24.075mm,13.575mm,Top,0.0
+lim_en1,330R,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,12.075mm,6.575mm,Top,0.0
+lim_fbl1,330R,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,12.075mm,13.575mm,Top,0.0
+pd_en2,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,32.075mm,5.575mm,Top,0.0
+pd_enable1,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,66.075mm,45.575mm,Top,0.0
+pd_i14,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,42.075mm,45.575mm,Top,0.0
+pd_i23,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,54.075mm,45.575mm,Top,0.0
+pd_ib1,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,47.075mm,5.575mm,Top,0.0
+pu_i2c_1,4.7k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,56.075mm,32.075mm,Top,0.0
+pu_i2c_2,4.7k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,56.075mm,26.075mm,Top,0.0
