@@ -213,4 +213,17 @@ Realign the EEPROM time with the RTC time, reboot, and check after a few minutes
 - Add support for Bluetooth communication.
 - Figure out some predictable behavior for when the RTC is known to be f*cked up, i.e., start from 1970 and stop calculating DST.
 
+## Technical & Safety Disclaimer
 
+> **IMPORTANT — Educational & Amateur Documentation Only**
+>
+> - **Design documentation provided "AS IS"**: All firmware, schematics, PCB layouts, Gerber files, and BOM/CPL files in this repository are provided strictly "AS IS" for educational and experimental purposes. They do **not** represent a certified commercial product (no CE, FCC, UL, or RoHS certification).
+> - **Builder responsibility**: Anyone who fabricates, solders, or uses this board is **solely responsible** for electrical safety, compliance with local regulations (e.g., RoHS/EMC), and safe operation with vintage Solari Udine clocks.
+> - **Electrical warnings**: Maximum supported input voltage is **24V DC** (12V DC recommended; do **not** exceed 24V DC and never apply 48V). Always power the board from an external **Class II** double-insulated power supply isolated from 230V AC mains, protect the supply line with an appropriately rated fuse (e.g., 1.5A–2A), and fit a heatsink on `U1` (`LM350T`/`LM317T`) when operating at 24V.
+
+## License
+
+This repository uses separate open-source licenses for firmware and hardware:
+
+- **Firmware / Software** (`solariUdineAutoPilot.ino`): licensed under the **MIT License** — see [LICENSE-SOFTWARE](LICENSE-SOFTWARE) (and [LICENSE](LICENSE)).
+- **Hardware** (`Arduino Autopilot Kicad/`, `Aurduino Autopilot  Kicad - Simplified/` — schematics, PCBs, Gerbers, BOM/CPL): licensed under the **CERN Open Hardware Licence Version 2 - Permissive (CERN-OHL-P v2)** — see [LICENSE-HARDWARE](LICENSE-HARDWARE).
