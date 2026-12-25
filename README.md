@@ -1,7 +1,12 @@
-# Legacy
-I'm stopping development on this board, I'll build a new, ESP32 based one with the following goals:
-- Perfoboard friendly, minimal board build effort, ideally just the ESP32, L293D and DC-DC converter.
-- WiFi connected, to allow NTP alignment and web UI configuration
+# Legacy — Superseded by the ESP32-C3 Version
+
+Development on this Arduino-based board has been superseded by the new **ESP32-C3** evolution: **[maunope/solari-udine-esp32](https://github.com/maunope/solari-udine-esp32)**.
+
+The ESP32-C3 version replaces the Arduino + external RTC + external EEPROM + 555 timer with a single WiFi-connected MCU featuring:
+- Automatic NTP sync + POSIX DST (plus an Offline pulse-only mode),
+- Internal wear-leveled Flash journal (no external EEPROM),
+- OLED QR provisioning, mobile Web UI, Web OTA updates, ultrasonic 25 kHz PWM (`6V / 9V / 12V / 24V`), and Multi-Clock Unison,
+- Both a minimal DIY breakout PCB (`ESP32-C3 + L293D + MT3608`) and a compact JLCPCB Full-SMT PCBA (`DRV8870`) with 3D-printable enclosures.
 
 
 <p align="center"><img src="cifra12.png" width="320px" alt="Solari Udine Cifra 12"/></p>
